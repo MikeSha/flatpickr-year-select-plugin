@@ -7,8 +7,7 @@ import packageJSON from './package.json';
 export default defineConfig({
   plugins: [
     dts({
-      outDir: ['build'],
-      rollupTypes: true,
+      outDirs: ['build'],
       insertTypesEntry: true,
       tsconfigPath: './tsconfig.json'
     })
